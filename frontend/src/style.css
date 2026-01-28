@@ -1,0 +1,101 @@
+/* Base */
+:root {
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    color-scheme: light dark;
+    color: rgba(255, 255, 255, 0.87);
+    background-color: #242424;
+
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+}
+
+/* App layout */
+#app {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    padding: 24px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.subtitle {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: 24px;
+}
+
+.goals {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.goal {
+    padding: 16px 0;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.goal:last-child {
+    border-bottom: none;
+}
+
+.goal-title {
+    font-weight: 600;
+}
+
+.goal-progress {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* Toolbar */
+.toolbar {
+    display: flex;
+    justify-content: space-around;
+    padding: 14px 24px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.toolbar-btn {
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+.toolbar-btn:hover {
+    opacity: 0.7;
+}
+
+/* Light mode */
+@media (prefers-color-scheme: light) {
+    :root {
+        color: #213547;
+        background-color: #ffffff;
+    }
+}
